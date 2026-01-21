@@ -98,3 +98,12 @@ document.addEventListener('DOMContentLoaded', () => {
     // Revisar cambio de programa cada minuto
     setInterval(updateLiveSchedule, 60000);
 });
+
+window.addEventListener('load', () => {
+    const loader = document.getElementById('preloader');
+    
+    // Le damos un pequeño margen de 500ms para que la transición sea suave
+    setTimeout(() => {
+        loader.classList.add('preloader-hidden');
+    }, 500);
+});
